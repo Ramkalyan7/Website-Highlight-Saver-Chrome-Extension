@@ -1,0 +1,69 @@
+body {
+  width: 320px;
+  margin: 0;
+  padding: 10px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid whitesmoke;
+  padding-bottom: 10px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 18px;
+  color: gray;
+}
+
+.text-btn {
+  background: none;
+  border: none;
+  color: rgb(181, 72, 72);
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.card {
+  background: white;
+  border: 1px solid whitesmoke;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.text {
+  font-size: 14px;
+  color: gray;
+  margin-bottom: 8px;
+  line-height: 1.4;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+button.action-btn {
+  padding: 4px 8px;
+  border: 1px solid whitesmoke;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+button.ai-btn {
+  background-color: white;
+  color: rgb(73, 138, 195);
+  border: none;
+}
+button.del-btn {
+  color: rgb(185, 82, 82);
+  border-color: whitesmoke;
+}
